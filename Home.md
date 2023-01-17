@@ -1,6 +1,6 @@
 Welcome to the runflow wiki!
 
-**快速开始**
+**[快速开始](/%E5%BF%AB%E9%80%9F%E5%BC%80%E5%A7%8B)**
 
 
 建议用 [runflow在线流程设计器](http://123.249.93.130/runflow/) 进行流程设计
