@@ -13,7 +13,8 @@ Welcome to the runflow wiki!
 
 
 
-**未完待续，文档正在补充中。。。。**
+### spring容器
+如果当前环境是有spring环境，el表达式中可以直用${beanName.Method()}直接访问，其中beanName是spring容器中bean的名称，不用在初始参数中声明。
 
 
 
