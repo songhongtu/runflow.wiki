@@ -4,7 +4,7 @@ Welcome to the runflow wiki!
 
 
 
-## **[在线demo](../runflow-demo)**
+## **[在线demo](../tree/master/runflow-demo)**
 
 
 建议用 [runflow在线流程设计器](http://123.249.93.130/runflow/) 进行流程设计（目前支持的节点有开始节点，结束节点，用户任务，调用活动，互斥网关，并行网关，在线流程设计器中有其它多余的节点）
